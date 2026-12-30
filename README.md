@@ -34,13 +34,13 @@
 在 Magpie → 插件 → 添加插件 中输入：
 
 ```
-github:GITHUB_OWNER/magpie-adaption-balance
+github:yuanlei1997/magpie-adaption-balance
 ```
 
 或使用 CLI：
 
 ```bash
-magpie plugin add github:GITHUB_OWNER/magpie-adaption-balance
+magpie plugin add github:yuanlei1997/magpie-adaption-balance
 ```
 
 ### 2. 本地目录安装（开发调试）

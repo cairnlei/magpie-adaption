@@ -22,7 +22,7 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yuanlei/magpie-adaption-balance.git"
+    "url": "git+https://github.com/yuanlei1997/magpie-adaption-balance.git"
   },
   "magpie": {
     "name": "AdaPtion",
