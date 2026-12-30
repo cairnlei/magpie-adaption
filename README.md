@@ -1,4 +1,4 @@
-# magpie-adaption-balance
+# magpie-adaption
 
 为 [magpie](https://usemagpie.ai/) 中的 **AdaPtion**（`https://api.prod.adaptionlabs.ai/api/v1`）提供 **API Key 余额（积分）显示** 的供应商插件，同时接管标准的 OpenAI 兼容聊天与模型列表拉取。
 
@@ -34,19 +34,19 @@
 在 Magpie → 插件 → 添加插件 中输入：
 
 ```
-github:yuanlei1997/magpie-adaption-balance
+github:yuanlei1997/magpie-adaption
 ```
 
 或使用 CLI：
 
 ```bash
-magpie plugin add github:yuanlei1997/magpie-adaption-balance
+magpie plugin add github:yuanlei1997/magpie-adaption
 ```
 
 ### 2. 本地目录安装（开发调试）
 
 ```bash
-magpie plugin add /path/to/magpie-adaption-balance
+magpie plugin add /path/to/magpie-adaption
 ```
 
 ### 3. 登录 AdaPtion（录入 API Key）

@@ -1,7 +1,7 @@
 {
-  "name": "magpie-adaption-balance",
+  "name": "magpie-adaption",
   "version": "0.1.0",
-  "description": "AdaPtion provider plugin for magpie: chat, models and real balance display via read-only credit estimate.",
+  "description": "AdaPtion provider plugin for magpie: API key sign-in, chat, models and credits balance.",
   "type": "module",
   "main": "./index.mjs",
   "exports": "./index.mjs",
@@ -22,14 +22,14 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/yuanlei1997/magpie-adaption-balance.git"
+    "url": "git+https://github.com/yuanlei1997/magpie-adaption.git"
   },
   "magpie": {
     "name": "AdaPtion",
     "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxMjggMTI4Ij4KICA8cmVjdCB3aWR0aD0iMTI4IiBoZWlnaHQ9IjEyOCIgcng9IjI4IiBmaWxsPSIjMWIxZjNiIi8+CiAgPHBhdGggZD0iTTM2IDkyIEw1OCAzNCBINzIgTDk0IDkyIEg4MCBMNzUuNSA3OSBINTQuNSBMNTAgOTIgWiBNNTguNSA2OCBINzEuNSBMNjUgNTAgWiIgZmlsbD0iIzhiN2NmZiIvPgogIDxjaXJjbGUgY3g9Ijk2IiBjeT0iMzQiIHI9IjEyIiBmaWxsPSIjNGFkZTgwIi8+Cjwvc3ZnPgo=",
     "summary": {
-      "zh": "AdaPtion 供应商插件：为现有 AdaPtion API Key 提供可用的余额（积分）显示，同时保留聊天与模型列表。",
-      "en": "AdaPtion provider plugin for magpie: displays account credits balance for your AdaPtion API key alongside chat and model listing."
+      "zh": "AdaPtion 供应商插件：支持 pt_live_… API Key 登录、模型列表、聊天与可用积分（余额）显示。",
+      "en": "AdaPtion provider plugin for magpie: API key sign-in, model listing, chat and credits balance."
     },
     "maxConcurrency": 4
   }
