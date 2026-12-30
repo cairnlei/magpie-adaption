@@ -51,13 +51,13 @@ Content-Type: application/json
 在 Magpie 窗口打开 **Plugins（插件）→ Add plugin（添加插件）**，输入：
 
 ```text
-github:yuanlei1997/magpie-adaption
+github:cairnlei/magpie-adaption
 ```
 
 或使用命令行：
 
 ```bash
-magpie plugin add github:yuanlei1997/magpie-adaption
+magpie plugin add github:cairnlei/magpie-adaption
 ```
 
 ### 本地目录安装（开发调试）
